@@ -8,3 +8,10 @@
   .accueil, .anime .plateau, .fin { overflow: hidden; }
   .fin { content-visibility: visible; }
 }
+
+/* Mobile diagnostic: precomposed opaque halo, no image alpha blending. */
+@media (max-width: 960px) and (pointer: coarse) {
+  .aura::before { content: ""; position: absolute; left: -49.383%; top: -43.337%; width: 198.765%; height: 186.349%; background: url('img/eclipse-opaque.webp') center / 100% 100% no-repeat; }
+  .lueur, .corps { visibility: hidden; }
+  .nappe { content: url('img/aube-opaque.webp'); }
+}
